@@ -15,6 +15,7 @@ Receptors can be organized with different degrees of clustering.
 
 
 2.  define a degree of clustering
+
    constant number of receptor molecules can either be found in clusters of between them  
 
 
